@@ -1,0 +1,65 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.choices-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.choice-btn {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 50%;
+  padding: 15px;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.choice-img {
+  width: 80px;
+  height: 80px;
+}
+
+.results-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.choice-display {
+  text-align: center;
+  margin: 20px;
+}
+
+.result-img {
+  width: 100px;
+  height: 100px;
+}
+
+.result-text-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.result-text {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.play-again-btn {
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 10px 16px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
